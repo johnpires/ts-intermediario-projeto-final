@@ -1,0 +1,26 @@
+{
+  "name": "ts-intermediario-projeto-final",
+  "version": "1.0.0",
+  "description": "Biblioteca de Utilitários TypeScript com Generics, Validação e Eventos Type-Safe",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "run": "npm run build && npm start"
+  },
+  "keywords": [
+    "typescript",
+    "utils",
+    "library",
+    "generics",
+    "validation",
+    "events"
+  ],
+  "author": "DestinoDev",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}
